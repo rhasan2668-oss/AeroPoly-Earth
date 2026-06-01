@@ -1,0 +1,6 @@
+{
+  "name": "AeroPoly Earth",
+  "description": "A high-performance 3D third-person open-world drone flight simulator featuring low-poly procedural terrain, flight physics, racing checkpoints, cargo missions, custom drone shop upgrades, and local offline persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
